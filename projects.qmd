@@ -13,12 +13,6 @@ listing:
     #     [TODO: one-line summary]
     #
     #     **Tools:** [TODO] · **Date:** [TODO]
-    - title: "Predicting Player Performance with Vancouver Whitecaps FC (Capstone)"
-      image: /images/soccer.png
-      description: |
-        An end-to-end Python, R, and SQL pipeline using linear mixed-effects models to predict first-team player performance from match data, improving prediction accuracy by 19.5% over the club's previous model. Received the Audience Choice Award for Best Capstone Presentation.
-
-        **Tools:** Python, R, SQL, linear mixed-effects models · **Date:** May – Jun 2024 · **Team:** UBC MDS capstone team project with Vancouver Whitecaps FC (private, no public link)
     - path: https://medium.com/@jake.barnabe10/defense-wins-championships-coachs-fact-or-fallacy-82e849bbd7df
       image: /images/basketball.jpeg
       title: "“Defense wins championships”: Coach’s fact or fallacy?"
