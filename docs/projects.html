@@ -73,7 +73,7 @@ ul.task-list li input[type="checkbox"] {
     const options = {
       valueNames: ['listing-image','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-path","listing-image","listing-title","listing-description"],
+      searchColumns: ["listing-title","listing-image","listing-description","listing-path"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -143,7 +143,7 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text"></span></a>
   </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="mailto:jake.barnabe@queensu.ca" rel="" target=""><i class="bi bi-envelope-fill" role="img">
+    <a class="nav-link" href="mailto:jake.barnabe10@gmail.com" rel="" target=""><i class="bi bi-envelope-fill" role="img">
 </i> 
  <span class="menu-text"></span></a>
   </li>  
@@ -189,57 +189,23 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-listing quarto-listing-container-grid" id="listing-listing">
 <div class="list grid quarto-listing-cols-3">
 <div class="g-col-1" data-index="0">
-<a href="https://dsci-532-2024-15-dreamhouse.onrender.com/" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img src="./images/dreamhouse_pic.jpeg" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Dreamhouse - A Real-Estate Dashboard
-</h5>
-<div class="card-text listing-description">
-A dashboard built using Plotly Dash to help newcomers to real-estate explore the markets of the 50 most populous cities in the US.
-</div>
-</div>
-</div>
-</a>
-</div>
-<div class="g-col-1" data-index="1">
-<a href="https://ubc-mds.github.io/fifa-potential/high-potential-fifa-prediction-report.html" class="quarto-grid-link">
+<a href="" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
 <img src="./images/soccer.png" class="thumbnail-image card-img" style="height: 150px;">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
-Predicting high-potential FIFA players using individual performance data
+Predicting Player Performance with Vancouver Whitecaps FC (Capstone)
 </h5>
 <div class="card-text listing-description">
-A classifier model to identify soccer players with high potential.
+<p>An end-to-end Python, R, and SQL pipeline using linear mixed-effects models to predict first-team player performance from match data, improving prediction accuracy by 19.5% over the club’s previous model. Received the Audience Choice Award for Best Capstone Presentation. <strong>Tools:</strong> Python, R, SQL, linear mixed-effects models · <strong>Date:</strong> May – Jun 2024 · <strong>Team:</strong> UBC MDS capstone team project with Vancouver Whitecaps FC (private, no public link)</p>
 </div>
 </div>
 </div>
 </a>
 </div>
-<div class="g-col-1" data-index="2">
-<a href="https://github.com/UBC-MDS/quanteda" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img src="./images/quanteda_logo.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-quanteda Python Package
-</h5>
-<div class="card-text listing-description">
-A package for simplifying the EDA of time-series data.
-</div>
-</div>
-</div>
-</a>
-</div>
-<div class="g-col-1" data-index="3">
+<div class="g-col-1" data-index="1">
 <a href="https://medium.com/@jake.barnabe10/defense-wins-championships-coachs-fact-or-fallacy-82e849bbd7df" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -250,7 +216,58 @@ A package for simplifying the EDA of time-series data.
 “Defense wins championships”: Coach’s fact or fallacy?
 </h5>
 <div class="card-text listing-description">
-In this blog post, I use logistic regression and data from 10 NCAA men’s basketball seasons to assess the validity of a common coaching adage.
+<p>A blog post using logistic regression and data from 10 NCAA men’s basketball seasons to test a common coaching adage. <strong>Tools:</strong> Logistic regression, [TODO: language/tools] · <strong>Date:</strong> [TODO: date]</p>
+</div>
+</div>
+</div>
+</a>
+</div>
+<div class="g-col-1" data-index="2">
+<a href="https://ubc-mds-2023-24.github.io/fifa-potential/high-potential-fifa-prediction-report.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img src="./images/soccer.png" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Predicting high-potential FIFA players using individual performance data
+</h5>
+<div class="card-text listing-description">
+<p>An RBF SVM classifier that identifies soccer players with high potential from FIFA22 player attributes. <strong>Tools:</strong> Python, SVM (RBF kernel), Docker, Make · <strong>Date:</strong> Nov – Dec 2023 · <strong>Team:</strong> UBC MDS team project (4 people) [TODO: your role]</p>
+</div>
+</div>
+</div>
+</a>
+</div>
+<div class="g-col-1" data-index="3">
+<a href="https://github.com/UBC-MDS-2023-24/quanteda" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img src="./images/quanteda_logo.png" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+quanteda Python Package
+</h5>
+<div class="card-text listing-description">
+<p>A Python package, published to PyPI, that simplifies exploratory data analysis of time-series data. <strong>Tools:</strong> Python, PyPI · <strong>Date:</strong> Jan – Feb 2024 · <strong>Team:</strong> UBC MDS team project (4 people) [TODO: your role]</p>
+</div>
+</div>
+</div>
+</a>
+</div>
+<div class="g-col-1" data-index="4">
+<a href="https://dsci-532-2024-15-dreamhouse.onrender.com/" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img src="./images/dreamhouse_pic.jpeg" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Dreamhouse - A Real-Estate Dashboard
+</h5>
+<div class="card-text listing-description">
+<p>A Plotly Dash dashboard that helps newcomers to real estate explore the markets of the 50 most populous US cities. (The app may take a minute to load.) <strong>Tools:</strong> Python, Plotly Dash, Render · <strong>Date:</strong> Mar – Apr 2024 · <strong>Team:</strong> UBC MDS team project (4 people) [TODO: your role]</p>
 </div>
 </div>
 </div>

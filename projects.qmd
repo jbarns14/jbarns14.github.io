@@ -4,25 +4,52 @@ title: Projects
 subtitle: "Working on new ones everyday!"
 listing:
   contents:
-    - path: https://dsci-532-2024-15-dreamhouse.onrender.com/
-      image: /images/dreamhouse_pic.jpeg
-      title: "Dreamhouse - A Real-Estate Dashboard"
-      description: "A dashboard built using Plotly Dash to help newcomers to real-estate explore the markets of the 50 most populous cities in the US."
-    - path: https://ubc-mds.github.io/fifa-potential/high-potential-fifa-prediction-report.html
+    # Placeholder slot for the upcoming sports/media causal-inference project.
+    # Uncomment and fill in when it's ready.
+    # - path: [TODO: link]
+    #   image: /images/[TODO: image]
+    #   title: "[TODO: project title]"
+    #   description: |
+    #     [TODO: one-line summary]
+    #
+    #     **Tools:** [TODO] · **Date:** [TODO]
+    - title: "Predicting Player Performance with Vancouver Whitecaps FC (Capstone)"
       image: /images/soccer.png
-      title: "Predicting high-potential FIFA players using individual performance data"
-      description: "A classifier model to identify soccer players with high potential."
-    - path: https://github.com/UBC-MDS/quanteda
-      image: /images/quanteda_logo.png
-      title: "quanteda Python Package"
-      description: "A package for simplifying the EDA of time-series data."
+      description: |
+        An end-to-end Python, R, and SQL pipeline using linear mixed-effects models to predict first-team player performance from match data, improving prediction accuracy by 19.5% over the club's previous model. Received the Audience Choice Award for Best Capstone Presentation.
+
+        **Tools:** Python, R, SQL, linear mixed-effects models · **Date:** May – Jun 2024 · **Team:** UBC MDS capstone team project with Vancouver Whitecaps FC (private, no public link)
     - path: https://medium.com/@jake.barnabe10/defense-wins-championships-coachs-fact-or-fallacy-82e849bbd7df
       image: /images/basketball.jpeg
       title: "“Defense wins championships”: Coach’s fact or fallacy?"
-      description: "In this blog post, I use logistic regression and data from 10 NCAA men’s basketball seasons to assess the validity of a common coaching adage. 
-"
+      description: |
+        A blog post using logistic regression and data from 10 NCAA men’s basketball seasons to test a common coaching adage.
+
+        **Tools:** Logistic regression, [TODO: language/tools] · **Date:** [TODO: date]
+    - path: https://ubc-mds-2023-24.github.io/fifa-potential/high-potential-fifa-prediction-report.html
+      image: /images/soccer.png
+      title: "Predicting high-potential FIFA players using individual performance data"
+      description: |
+        An RBF SVM classifier that identifies soccer players with high potential from FIFA22 player attributes.
+
+        **Tools:** Python, SVM (RBF kernel), Docker, Make · **Date:** Nov – Dec 2023 · **Team:** UBC MDS team project (4 people) [TODO: your role]
+    - path: https://github.com/UBC-MDS-2023-24/quanteda
+      image: /images/quanteda_logo.png
+      title: "quanteda Python Package"
+      description: |
+        A Python package, published to PyPI, that simplifies exploratory data analysis of time-series data.
+
+        **Tools:** Python, PyPI · **Date:** Jan – Feb 2024 · **Team:** UBC MDS team project (4 people) [TODO: your role]
+    - path: https://dsci-532-2024-15-dreamhouse.onrender.com/
+      image: /images/dreamhouse_pic.jpeg
+      title: "Dreamhouse - A Real-Estate Dashboard"
+      description: |
+        A Plotly Dash dashboard that helps newcomers to real estate explore the markets of the 50 most populous US cities. (The app may take a minute to load.)
+
+        **Tools:** Python, Plotly Dash, Render · **Date:** Mar – Apr 2024 · **Team:** UBC MDS team project (4 people) [TODO: your role]
   type: grid
   feed: true
   fields: [image, title, description]
+  max-description-length: 1000
 
 ---

@@ -1,5 +1,7 @@
 ---
 title: "Jake Barnabe"
+pagetitle: "Jake Barnabe | Data Scientist: Predictive Modelling, Statistics & Sports Analytics"
+description: "Jake Barnabe is a Data Scientist specializing in predictive modelling, statistics and sports analytics, working in Python, SQL and R."
 toc: false
 about:
   id: hero-heading
@@ -16,14 +18,17 @@ about:
       href: https://www.linkedin.com/in/jake-barnabe/
     - icon: envelope
       text: Email
-      href: mailto:jake.barnabe@queensu.ca
+      href: mailto:jake.barnabe10@gmail.com
 ---
 
 ---
 
-Welcome to my page!
+**Data Scientist** | Python · SQL · R | Predictive Modelling & Statistical Analysis | Machine Learning | Sports Analytics
 
-I've created this website to share a little about me, my projects, experiences, and interests. 
+I build predictive models that forecast sales at proposed locations for national restaurant and retail chains, and I'm passionate about sports analytics.
+
+[View my projects](projects.qmd){.btn .btn-primary} [View my resume](resume.qmd){.btn .btn-outline-primary}
+
 ---
 
 ::: mainbox
