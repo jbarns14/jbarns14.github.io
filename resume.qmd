@@ -1,10 +1,10 @@
 ---
 pagetitle: Resume | Jake Barnabe
 title: My Resume
+subtitle: "Last updated: November 2026"
 
 ---
 
-You can download the PDF of my resume from [this link](assets/jakebarnabe_resume.pdf).
+[Open in a new tab](assets/jakebarnabe_resume.pdf){.btn .btn-primary target="_blank" rel="noopener"} [Download PDF](assets/jakebarnabe_resume.pdf){.btn .btn-outline-primary download="Jake_Barnabe_Resume.pdf"}
 
-<iframe src="assets/jakebarnabe_resume.pdf" width="100%" height="1200px">
-
+<iframe src="assets/jakebarnabe_resume.pdf" width="100%" height="1200px" title="Jake Barnabe resume"></iframe>
