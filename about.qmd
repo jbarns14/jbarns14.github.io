@@ -35,8 +35,8 @@ For more details, check out my [resume](resume.qmd).
 ### Data Scientist · Statistics Canada
 *Vancouver, BC (Hybrid) · Aug 2024 – Nov 2024*
 
-- Worked on a team building a natural language processing (NLP) machine translation model trained on Statistics Canada texts.
-- Tuned the model to capture the tone and writing style of Statistics Canada's official releases.
+- Helped build an NLP machine translation model, trained on Statistics Canada publications, to automate English–French translation of official content.
+- Fine-tuned the model to match the tone and writing style of Statistics Canada's official releases.
 
 ### Analyst · Statistics Canada
 *Ottawa, ON · Jan 2022 – Aug 2023*
