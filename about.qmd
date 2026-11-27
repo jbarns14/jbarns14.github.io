@@ -35,8 +35,8 @@ For more details, check out my [resume](resume.qmd).
 ### Data Scientist · Statistics Canada
 *Vancouver, BC (Hybrid) · Aug 2024 – Nov 2024*
 
-- Worked on natural language processing (NLP) and machine translation projects.
-- [TODO: 1–2 bullets from Jake]
+- Worked on a team building a natural language processing (NLP) machine translation model trained on Statistics Canada texts.
+- Tuned the model to capture the tone and writing style of Statistics Canada's official releases.
 
 ### Analyst · Statistics Canada
 *Ottawa, ON · Jan 2022 – Aug 2023*
@@ -85,8 +85,8 @@ For more details, check out my [resume](resume.qmd).
 ## Skills
 
 - **Languages:** Python, R, SQL
-- **ML/Stats:** Predictive modelling, regression, forecasting, KNN, Random Forest, XGBoost, mixed-effects models, A/B testing [TODO: confirm], bootstrapping
-- **Tools:** Git/GitHub, AWS, Spark/PySpark, Snowflake, TensorFlow, MongoDB, Docker, Plotly Dash, Quarto [TODO: remove any no longer used]
+- **ML/Stats:** Predictive modelling, regression, forecasting, KNN, Random Forest, XGBoost, mixed-effects models, A/B testing, bootstrapping
+- **Tools:** Git/GitHub, AWS, Spark/PySpark, Snowflake, Docker, Plotly Dash, Quarto
 
 ## Get in touch
 

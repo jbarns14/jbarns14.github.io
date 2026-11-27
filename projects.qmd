@@ -19,28 +19,28 @@ listing:
       description: |
         A blog post using logistic regression and data from 10 NCAA men’s basketball seasons to test a common coaching adage.
 
-        **Tools:** Logistic regression, [TODO: language/tools] · **Date:** [TODO: date]
+        **Tools:** Python (pandas, scikit-learn, Altair), logistic regression · **Date:** Jul 2024
     - path: https://ubc-mds-2023-24.github.io/fifa-potential/high-potential-fifa-prediction-report.html
       image: /images/soccer.png
       title: "Predicting high-potential FIFA players using individual performance data"
       description: |
         An RBF SVM classifier that identifies soccer players with high potential from FIFA22 player attributes.
 
-        **Tools:** Python, SVM (RBF kernel), Docker, Make · **Date:** Nov – Dec 2023 · **Team:** UBC MDS team project (4 people) [TODO: your role]
+        **Tools:** Python, SVM (RBF kernel), Docker, Make · **Date:** Nov – Dec 2023 · **Team:** UBC MDS team project (4 people)
     - path: https://github.com/UBC-MDS-2023-24/quanteda
       image: /images/quanteda_logo.png
       title: "quanteda Python Package"
       description: |
         A Python package, published to PyPI, that simplifies exploratory data analysis of time-series data.
 
-        **Tools:** Python, PyPI · **Date:** Jan – Feb 2024 · **Team:** UBC MDS team project (4 people) [TODO: your role]
+        **Tools:** Python, PyPI · **Date:** Jan – Feb 2024 · **Team:** UBC MDS team project (4 people)
     - path: https://dsci-532-2024-15-dreamhouse.onrender.com/
       image: /images/dreamhouse_pic.jpeg
       title: "Dreamhouse - A Real-Estate Dashboard"
       description: |
         A Plotly Dash dashboard that helps newcomers to real estate explore the markets of the 50 most populous US cities. (The app may take a minute to load.)
 
-        **Tools:** Python, Plotly Dash, Render · **Date:** Mar – Apr 2024 · **Team:** UBC MDS team project (4 people) [TODO: your role]
+        **Tools:** Python, Plotly Dash, Render · **Date:** Mar – Apr 2024 · **Team:** UBC MDS team project (4 people)
   type: grid
   feed: true
   fields: [image, title, description]
